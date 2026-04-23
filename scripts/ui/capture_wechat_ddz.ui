@@ -1,0 +1,315 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>980</width>
+    <height>900</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>窗口截图采集 · 欢乐斗地主 / 微信</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="mainLayout">
+    <item>
+     <layout class="QHBoxLayout" name="keywordLayout">
+      <item>
+       <widget class="QLabel" name="lblKeyword">
+        <property name="text">
+         <string>标题关键词</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLineEdit" name="editKeyword">
+        <property name="text">
+         <string>腾讯欢乐斗地主</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btnSearchWindow">
+        <property name="text">
+         <string>搜索窗口</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+    <item>
+     <widget class="QLabel" name="lblWindowHint">
+      <property name="text">
+       <string>点击一行即可选中目标窗口；关键词可匹配标题或 PID。</string>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">color: #666;</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QTreeWidget" name="treeWindows">
+      <column>
+       <property name="text">
+        <string>选中</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>PID</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>窗口标题</string>
+       </property>
+      </column>
+     </widget>
+    </item>
+    <item>
+     <layout class="QHBoxLayout" name="outputLayout">
+      <item>
+       <widget class="QLabel" name="lblOutputDir">
+        <property name="text">
+         <string>保存目录</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLineEdit" name="editOutputDir"/>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btnOpenOutputDir">
+        <property name="text">
+         <string>打开目录</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+    <item>
+     <layout class="QHBoxLayout" name="intervalLayout">
+      <item>
+       <widget class="QLabel" name="lblInterval">
+        <property name="text">
+         <string>定时秒数</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLineEdit" name="editIntervalSec">
+        <property name="text">
+         <string>2</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="lblIntervalHint">
+        <property name="text">
+         <string>（≥0.5，开始定时后按此间隔连拍）</string>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">color: #666;</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+    <item>
+     <widget class="QGroupBox" name="groupWindowSize">
+      <property name="title">
+       <string>窗口尺寸</string>
+      </property>
+      <layout class="QVBoxLayout" name="windowSizeLayout">
+       <item>
+        <layout class="QHBoxLayout" name="windowSizeRow">
+         <item>
+          <widget class="QLabel" name="lblFixW">
+           <property name="text">
+            <string>宽</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QLineEdit" name="editFixW">
+           <property name="text">
+            <string>1280</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QLabel" name="lblFixH">
+           <property name="text">
+            <string>高</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QLineEdit" name="editFixH">
+           <property name="text">
+            <string>640</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="btnResizeWindow">
+           <property name="text">
+            <string>调整窗口</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="btnGetWindowSize">
+           <property name="text">
+            <string>获取窗口尺寸</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </item>
+      </layout>
+     </widget>
+    </item>
+    <item>
+     <layout class="QHBoxLayout" name="captureButtonsLayout">
+      <item>
+       <widget class="QPushButton" name="btnCaptureOne">
+        <property name="text">
+         <string>截一张</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btnToggleAutoCapture">
+        <property name="text">
+         <string>开始定时截屏</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+    <item>
+     <widget class="QGroupBox" name="groupYolo">
+      <property name="title">
+       <string>YOLO 识别（窗口截图画面）</string>
+      </property>
+      <layout class="QVBoxLayout" name="yoloLayout">
+       <item>
+        <layout class="QHBoxLayout" name="weightsLayout">
+         <item>
+          <widget class="QLabel" name="lblModelWeight">
+           <property name="text">
+            <string>模型权重</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QComboBox" name="comboWeights"/>
+         </item>
+         <item>
+          <widget class="QPushButton" name="btnRefreshWeights">
+           <property name="text">
+            <string>刷新</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </item>
+       <item>
+        <layout class="QHBoxLayout" name="inferButtonsLayout">
+         <item>
+          <widget class="QPushButton" name="btnLoadModel">
+           <property name="text">
+            <string>加载到CUDA</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="btnUnloadModel">
+           <property name="text">
+            <string>卸载CUDA</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="btnToggleInfer">
+           <property name="text">
+            <string>开始识别</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="btnInferOne">
+           <property name="text">
+            <string>测试一张识别</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </item>
+      </layout>
+     </widget>
+    </item>
+    <item>
+      <layout class="QHBoxLayout" name="bottomLayout">
+       <item>
+        <widget class="QGroupBox" name="groupLog">
+         <property name="title">
+          <string>实时检测日志</string>
+         </property>
+         <layout class="QVBoxLayout" name="logLayout">
+          <item>
+           <widget class="QPlainTextEdit" name="textLog">
+            <property name="readOnly">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item>
+        <widget class="QGroupBox" name="groupPreview">
+         <property name="title">
+          <string>右侧预览（叠框图）</string>
+         </property>
+         <layout class="QVBoxLayout" name="previewLayout">
+          <item>
+           <widget class="QLabel" name="lblPreview">
+            <property name="text">
+             <string>尚未生成预览</string>
+            </property>
+            <property name="alignment">
+             <set>Qt::AlignCenter</set>
+            </property>
+            <property name="styleSheet">
+             <string notr="true">background: #f3f3f3; border: 1px solid #ccc; min-width: 300px; min-height: 220px;</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+      </layout>
+    </item>
+    <item>
+     <widget class="QLabel" name="lblStatus">
+      <property name="text">
+       <string>就绪</string>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">color: #333;</string>
+      </property>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar"/>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

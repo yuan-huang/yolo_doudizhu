@@ -1,0 +1,30 @@
+# 相对「项目根目录」datasets/game（Ultralytics 用 cwd 判断 path 是否存在；../ 会误判并拼到全局 datasets_dir）
+path: datasets/game
+train: images/train
+val: images/val
+
+# 与 datasets/game/classes.txt 行序一致（一行 = 一个 class id，从 0 起）
+nc: 22
+names:
+  0: "1"
+  1: "10"
+  2: "2"
+  3: "3"
+  4: "4"
+  5: "5"
+  6: "6"
+  7: "7"
+  8: "8"
+  9: "9"
+  10: A
+  11: J
+  12: K
+  13: Q
+  14: 上家地主
+  15: 下家地主
+  16: 不出
+  17: 大王
+  18: 小鬼
+  19: 开始游戏
+  20: 我是地主
+  21: 退出本局

@@ -1,0 +1,471 @@
+{
+  "id": 102,
+  "result": [
+    {
+      "original_width": 1280,
+      "original_height": 640,
+      "image_rotation": 0,
+      "value": {
+        "x": 13.521126760563382,
+        "y": 66.85446110462269,
+        "width": 2.72300469483568,
+        "height": 9.389671361502351,
+        "rotation": 0,
+        "rectanglelabels": [
+          "\u5927\u738b"
+        ]
+      },
+      "id": "qZdSBSiHxU",
+      "from_name": "label",
+      "to_name": "image",
+      "type": "rectanglelabels",
+      "origin": "manual"
+    },
+    {
+      "original_width": 1280,
+      "original_height": 640,
+      "image_rotation": 0,
+      "value": {
+        "x": 40.28123923244218,
+        "y": 64.45940382523918,
+        "width": 2.990430622009569,
+        "height": 7.706942404149224,
+        "rotation": 0,
+        "rectanglelabels": [
+          "10"
+        ]
+      },
+      "id": "zB4w6DdSBG",
+      "from_name": "label",
+      "to_name": "image",
+      "type": "rectanglelabels",
+      "origin": "manual"
+    },
+    {
+      "original_width": 1280,
+      "original_height": 640,
+      "image_rotation": 0,
+      "value": {
+        "x": 43.94691915448031,
+        "y": 64.35652380162976,
+        "width": 2.870813397129176,
+        "height": 8.133971291866033,
+        "rotation": 0,
+        "rectanglelabels": [
+          "10"
+        ]
+      },
+      "id": "IoPes04SFI",
+      "from_name": "label",
+      "to_name": "image",
+      "type": "rectanglelabels",
+      "origin": "manual"
+    },
+    {
+      "original_width": 1280,
+      "original_height": 640,
+      "image_rotation": 0,
+      "value": {
+        "x": 24.99595577993383,
+        "y": 67.03708594481907,
+        "width": 2.631578947368421,
+        "height": 8.133971291866018,
+        "rotation": 0,
+        "rectanglelabels": [
+          "A"
+        ]
+      },
+      "id": "shIUJQHhX_",
+      "from_name": "label",
+      "to_name": "image",
+      "type": "rectanglelabels",
+      "origin": "manual"
+    },
+    {
+      "original_width": 1280,
+      "original_height": 640,
+      "image_rotation": 0,
+      "value": {
+        "x": 28.704090572140977,
+        "y": 66.7978514950583,
+        "width": 3.1100478468899553,
+        "height": 7.655502392344501,
+        "rotation": 0,
+        "rectanglelabels": [
+          "A"
+        ]
+      },
+      "id": "z3Ln3HZ_uS",
+      "from_name": "label",
+      "to_name": "image",
+      "type": "rectanglelabels",
+      "origin": "manual"
+    },
+    {
+      "original_width": 1280,
+      "original_height": 640,
+      "image_rotation": 0,
+      "value": {
+        "x": 32.58328279084395,
+        "y": 67.60046925868718,
+        "width": 2.751196172248804,
+        "height": 7.519147966193179,
+        "rotation": 0,
+        "rectanglelabels": [
+          "Q"
+        ]
+      },
+      "id": "zZRpVuBnwa",
+      "from_name": "label",
+      "to_name": "image",
+      "type": "rectanglelabels",
+      "origin": "manual"
+    },
+    {
+      "original_width": 1280,
+      "original_height": 640,
+      "image_rotation": 0,
+      "value": {
+        "x": 36.23997573960507,
+        "y": 67.41267646256172,
+        "width": 2.828357706044882,
+        "height": 7.537113575456026,
+        "rotation": 0,
+        "rectanglelabels": [
+          "Q"
+        ]
+      },
+      "id": "5qM9ZGj4HO",
+      "from_name": "label",
+      "to_name": "image",
+      "type": "rectanglelabels",
+      "origin": "manual"
+    },
+    {
+      "original_width": 1280,
+      "original_height": 640,
+      "image_rotation": 0,
+      "value": {
+        "x": 16.939146842779177,
+        "y": 66.84929150686301,
+        "width": 2.9389895994788464,
+        "height": 8.782269020080754,
+        "rotation": 0,
+        "rectanglelabels": [
+          "\u5c0f\u9b3c"
+        ]
+      },
+      "id": "JiTtfwJpEi",
+      "from_name": "label",
+      "to_name": "image",
+      "type": "rectanglelabels",
+      "origin": "manual"
+    },
+    {
+      "original_width": 1280,
+      "original_height": 640,
+      "image_rotation": 0,
+      "value": {
+        "x": 21.236381607026534,
+        "y": 67.17344037097038,
+        "width": 2.751196172248804,
+        "height": 7.89473684210526,
+        "rotation": 0,
+        "rectanglelabels": [
+          "2"
+        ]
+      },
+      "id": "2ytcWwIycK",
+      "from_name": "label",
+      "to_name": "image",
+      "type": "rectanglelabels",
+      "origin": "manual"
+    },
+    {
+      "original_width": 1280,
+      "original_height": 640,
+      "image_rotation": 0,
+      "value": {
+        "x": 74.2243396210578,
+        "y": 67.60046597502605,
+        "width": 2.3923444976076524,
+        "height": 7.177033492822956,
+        "rotation": 0,
+        "rectanglelabels": [
+          "6"
+        ]
+      },
+      "id": "b9Ww2rfDEM",
+      "from_name": "label",
+      "to_name": "image",
+      "type": "rectanglelabels",
+      "origin": "manual"
+    },
+    {
+      "original_width": 1280,
+      "original_height": 640,
+      "image_rotation": 0,
+      "value": {
+        "x": 77.93247523418019,
+        "y": 67.36123480892637,
+        "width": 2.870813397129183,
+        "height": 7.416267942583745,
+        "rotation": 0,
+        "rectanglelabels": [
+          "3"
+        ]
+      },
+      "id": "mHm-NB17XW",
+      "from_name": "label",
+      "to_name": "image",
+      "type": "rectanglelabels",
+      "origin": "manual"
+    },
+    {
+      "original_width": 1280,
+      "original_height": 640,
+      "image_rotation": 0,
+      "value": {
+        "x": 47.91843565379518,
+        "y": 67.12200035916561,
+        "width": 3.1100478468899486,
+        "height": 8.133971291866033,
+        "rotation": 0,
+        "rectanglelabels": [
+          "7"
+        ]
+      },
+      "id": "ygoA3WKiGY",
+      "from_name": "label",
+      "to_name": "image",
+      "type": "rectanglelabels",
+      "origin": "manual"
+    },
+    {
+      "original_width": 1280,
+      "original_height": 640,
+      "image_rotation": 0,
+      "value": {
+        "x": 51.23424759080801,
+        "y": 67.17344037097033,
+        "width": 2.870813397129197,
+        "height": 7.89473684210526,
+        "rotation": 0,
+        "rectanglelabels": [
+          "7"
+        ]
+      },
+      "id": "DolnYc6mvt",
+      "from_name": "label",
+      "to_name": "image",
+      "type": "rectanglelabels",
+      "origin": "manual"
+    },
+    {
+      "original_width": 1280,
+      "original_height": 640,
+      "image_rotation": 0,
+      "value": {
+        "x": 55.06200042881083,
+        "y": 67.17344037097033,
+        "width": 2.990430622009569,
+        "height": 8.612440191387549,
+        "rotation": 0,
+        "rectanglelabels": [
+          "7"
+        ]
+      },
+      "id": "7KHjpsDI6u",
+      "from_name": "label",
+      "to_name": "image",
+      "type": "rectanglelabels",
+      "origin": "manual"
+    },
+    {
+      "original_width": 1280,
+      "original_height": 640,
+      "image_rotation": 0,
+      "value": {
+        "x": 70.51643192488261,
+        "y": 67.41784037558678,
+        "width": 3.004694835680766,
+        "height": 7.511733046297897,
+        "rotation": 0,
+        "rectanglelabels": [
+          "6"
+        ]
+      },
+      "id": "X6L4IDzL27",
+      "from_name": "label",
+      "to_name": "image",
+      "type": "rectanglelabels",
+      "origin": "manual"
+    },
+    {
+      "original_width": 1280,
+      "original_height": 640,
+      "image_rotation": 0,
+      "value": {
+        "x": 62.95673398725498,
+        "y": 67.7882604129821,
+        "width": 2.3923444976076524,
+        "height": 7.177033492822956,
+        "rotation": 0,
+        "rectanglelabels": [
+          "6"
+        ]
+      },
+      "id": "g-v5UIuBFy",
+      "from_name": "label",
+      "to_name": "image",
+      "type": "rectanglelabels",
+      "origin": "manual"
+    },
+    {
+      "original_width": 1280,
+      "original_height": 640,
+      "image_rotation": 0,
+      "value": {
+        "x": 66.6648696003774,
+        "y": 67.36123480892637,
+        "width": 2.870813397129183,
+        "height": 7.416267942583745,
+        "rotation": 0,
+        "rectanglelabels": [
+          "6"
+        ]
+      },
+      "id": "jMBKXQWId2",
+      "from_name": "label",
+      "to_name": "image",
+      "type": "rectanglelabels",
+      "origin": "manual"
+    },
+    {
+      "original_width": 1280,
+      "original_height": 640,
+      "image_rotation": 0,
+      "value": {
+        "x": 58.68544600938965,
+        "y": 67.60563481354282,
+        "width": 2.8169014084507182,
+        "height": 7.887321922209968,
+        "rotation": 0,
+        "rectanglelabels": [
+          "7"
+        ]
+      },
+      "id": "Ya0eJQ0BGV",
+      "from_name": "label",
+      "to_name": "image",
+      "type": "rectanglelabels",
+      "origin": "manual"
+    },
+    {
+      "original_width": 1280,
+      "original_height": 640,
+      "image_rotation": 0,
+      "value": {
+        "x": 23.75586854460094,
+        "y": 31.36150234741784,
+        "width": 2.065727699530516,
+        "height": 5.633802816901408,
+        "rotation": 0,
+        "rectanglelabels": [
+          "2"
+        ]
+      },
+      "id": "437FNaufAe",
+      "from_name": "label",
+      "to_name": "image",
+      "type": "rectanglelabels",
+      "origin": "manual"
+    },
+    {
+      "original_width": 1280,
+      "original_height": 640,
+      "image_rotation": 0,
+      "value": {
+        "x": 71.26760563380282,
+        "y": 30.98591650368374,
+        "width": 2.1596244131455506,
+        "height": 6.384976525821597,
+        "rotation": 0,
+        "rectanglelabels": [
+          "A"
+        ]
+      },
+      "id": "wtariAE7hx",
+      "from_name": "label",
+      "to_name": "image",
+      "type": "rectanglelabels",
+      "origin": "manual"
+    },
+    {
+      "original_width": 1280,
+      "original_height": 640,
+      "image_rotation": 0,
+      "value": {
+        "x": 16.431924882629108,
+        "y": 84.69483568075117,
+        "width": 2.72300469483568,
+        "height": 10.328638497652591,
+        "rotation": 0,
+        "rectanglelabels": [
+          "\u5730\u4e3b"
+        ]
+      },
+      "id": "_RtFCp-eRo",
+      "from_name": "label",
+      "to_name": "image",
+      "type": "rectanglelabels",
+      "origin": "manual"
+    }
+  ],
+  "created_username": " yorkmzt@gmail.com, 1",
+  "created_ago": "1\u00a0hour, 40\u00a0minutes",
+  "completed_by": {
+    "id": 1,
+    "first_name": "",
+    "last_name": "",
+    "email": "yorkmzt@gmail.com"
+  },
+  "task": {
+    "id": 182,
+    "data": {
+      "image": "/data/local-files/?d=captures%5Craw_1280_640%5Ccap_20260419_230424_899.png"
+    },
+    "meta": {},
+    "created_at": "2026-04-19T15:32:32.121032Z",
+    "updated_at": "2026-04-20T04:31:32.570589Z",
+    "is_labeled": true,
+    "allow_skip": true,
+    "overlap": 1,
+    "inner_id": 56,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "precomputed_agreement": null,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 3,
+    "updated_by": 1,
+    "file_upload": null,
+    "comment_authors": []
+  },
+  "was_cancelled": false,
+  "ground_truth": false,
+  "created_at": "2026-04-20T04:31:32.486985Z",
+  "updated_at": "2026-04-20T04:31:32.486985Z",
+  "draft_created_at": "2026-04-20T04:30:56.573508Z",
+  "lead_time": 32.677,
+  "import_id": null,
+  "last_action": null,
+  "bulk_created": false,
+  "project": 3,
+  "updated_by": 1,
+  "parent_prediction": null,
+  "parent_annotation": null,
+  "last_created_by": null
+}

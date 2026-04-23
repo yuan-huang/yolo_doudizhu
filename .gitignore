@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+runs/
+*.pt
+!datasets/**/.gitkeep
+.DS_Store
+.label-studio/
+deploy/label-studio/.env
+
+# 原始采集与脱库大图（不提交）
+captures/
+dataraw/
+
+# 数据集目录内图片（保留 yaml、labels/*.txt、目录结构 .gitkeep）
+datasets/**/*.png
+datasets/**/*.jpg
+datasets/**/*.jpeg
+datasets/**/*.webp
+datasets/**/*.bmp
+datasets/**/*.tif
+datasets/**/*.tiff
+datasets/**/*.gif
+datasets/**/*.mp4
+datasets/**/*.mov
+datasets/**/*.cache

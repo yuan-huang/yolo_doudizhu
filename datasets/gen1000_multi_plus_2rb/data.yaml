@@ -1,0 +1,34 @@
+path: e:/yolo_doudizhu/datasets/gen1000_multi_plus_2rb
+train: images/train
+val: images/val
+nc: 29
+names:
+  0: 10b
+  1: 10r
+  2: 2b
+  3: 2r
+  4: 3b
+  5: 3r
+  6: 4b
+  7: 4r
+  8: 5b
+  9: 5r
+  10: 6b
+  11: 6r
+  12: 7b
+  13: 7r
+  14: 8b
+  15: 8r
+  16: 9b
+  17: 9r
+  18: ab
+  19: ar
+  20: dz
+  21: jb
+  22: jr
+  23: kb
+  24: kr
+  25: ob
+  26: or
+  27: qb
+  28: qr

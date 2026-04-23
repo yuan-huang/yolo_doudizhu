@@ -1,0 +1,63 @@
+# 训练数据集配置
+path: ./dataset  # 数据集根目录
+train: images/train  # 训练集图片路径 (相对于path)
+val: images/val      # 验证集图片路径 (相对于path)
+test: images/test    # 测试集图片路径 (可选)
+
+# 类别定义
+nc: 54  # 类别总数 (52张正牌 + 2张王)
+names:
+  0: 3_Spade
+  1: 3_Heart
+  2: 3_Club
+  3: 3_Diamond
+  4: 4_Spade
+  5: 4_Heart
+  6: 4_Club
+  7: 4_Diamond
+  8: 5_Spade
+  9: 5_Heart
+  10: 5_Club
+  11: 5_Diamond
+  12: 6_Spade
+  13: 6_Heart
+  14: 6_Club
+  15: 6_Diamond
+  16: 7_Spade
+  17: 7_Heart
+  18: 7_Club
+  19: 7_Diamond
+  20: 8_Spade
+  21: 8_Heart
+  22: 8_Club
+  23: 8_Diamond
+  24: 9_Spade
+  25: 9_Heart
+  26: 9_Club
+  27: 9_Diamond
+  28: 10_Spade
+  29: 10_Heart
+  30: 10_Club
+  31: 10_Diamond
+  32: J_Spade
+  33: J_Heart
+  34: J_Club
+  35: J_Diamond
+  36: Q_Spade
+  37: Q_Heart
+  38: Q_Club
+  39: Q_Diamond
+  40: K_Spade
+  41: K_Heart
+  42: K_Club
+  43: K_Diamond
+  44: A_Spade
+  45: A_Heart
+  46: A_Club
+  47: A_Diamond
+  48: 2_Spade
+  49: 2_Heart
+  50: 2_Club
+  51: 2_Diamond
+  52: Small_Joker
+  53: Big_Joker

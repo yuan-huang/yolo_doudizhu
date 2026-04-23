@@ -1,0 +1,6 @@
+path: e:/yolo_doudizhu/datasets/gen200
+train: images/train
+val: images/val
+names:
+  0: dz
+nc: 1

@@ -1,0 +1,233 @@
+{
+  "categories": [
+    {
+      "id": 0,
+      "name": "10_Club"
+    },
+    {
+      "id": 1,
+      "name": "10_Diamond"
+    },
+    {
+      "id": 2,
+      "name": "10_Heart"
+    },
+    {
+      "id": 3,
+      "name": "10_Spade"
+    },
+    {
+      "id": 4,
+      "name": "2_Club"
+    },
+    {
+      "id": 5,
+      "name": "2_Diamond"
+    },
+    {
+      "id": 6,
+      "name": "2_Heart"
+    },
+    {
+      "id": 7,
+      "name": "2_Spade"
+    },
+    {
+      "id": 8,
+      "name": "3_Club"
+    },
+    {
+      "id": 9,
+      "name": "3_Diamond"
+    },
+    {
+      "id": 10,
+      "name": "3_Heart"
+    },
+    {
+      "id": 11,
+      "name": "3_Spade"
+    },
+    {
+      "id": 12,
+      "name": "4_Club"
+    },
+    {
+      "id": 13,
+      "name": "4_Diamond"
+    },
+    {
+      "id": 14,
+      "name": "4_Heart"
+    },
+    {
+      "id": 15,
+      "name": "4_Spade"
+    },
+    {
+      "id": 16,
+      "name": "5_Club"
+    },
+    {
+      "id": 17,
+      "name": "5_Diamond"
+    },
+    {
+      "id": 18,
+      "name": "5_Heart"
+    },
+    {
+      "id": 19,
+      "name": "5_Spade"
+    },
+    {
+      "id": 20,
+      "name": "6_Club"
+    },
+    {
+      "id": 21,
+      "name": "6_Diamond"
+    },
+    {
+      "id": 22,
+      "name": "6_Heart"
+    },
+    {
+      "id": 23,
+      "name": "6_Spade"
+    },
+    {
+      "id": 24,
+      "name": "7_Club"
+    },
+    {
+      "id": 25,
+      "name": "7_Diamond"
+    },
+    {
+      "id": 26,
+      "name": "7_Heart"
+    },
+    {
+      "id": 27,
+      "name": "7_Spade"
+    },
+    {
+      "id": 28,
+      "name": "8_Club"
+    },
+    {
+      "id": 29,
+      "name": "8_Diamond"
+    },
+    {
+      "id": 30,
+      "name": "8_Heart"
+    },
+    {
+      "id": 31,
+      "name": "8_Spade"
+    },
+    {
+      "id": 32,
+      "name": "9_Club"
+    },
+    {
+      "id": 33,
+      "name": "9_Diamond"
+    },
+    {
+      "id": 34,
+      "name": "9_Heart"
+    },
+    {
+      "id": 35,
+      "name": "9_Spade"
+    },
+    {
+      "id": 36,
+      "name": "A_Club"
+    },
+    {
+      "id": 37,
+      "name": "A_Diamond"
+    },
+    {
+      "id": 38,
+      "name": "A_Heart"
+    },
+    {
+      "id": 39,
+      "name": "A_Spade"
+    },
+    {
+      "id": 40,
+      "name": "Big_Joker"
+    },
+    {
+      "id": 41,
+      "name": "J_Club"
+    },
+    {
+      "id": 42,
+      "name": "J_Diamond"
+    },
+    {
+      "id": 43,
+      "name": "J_Heart"
+    },
+    {
+      "id": 44,
+      "name": "J_Spade"
+    },
+    {
+      "id": 45,
+      "name": "K_Club"
+    },
+    {
+      "id": 46,
+      "name": "K_Diamond"
+    },
+    {
+      "id": 47,
+      "name": "K_Heart"
+    },
+    {
+      "id": 48,
+      "name": "K_Spade"
+    },
+    {
+      "id": 49,
+      "name": "Landlord"
+    },
+    {
+      "id": 50,
+      "name": "Q_Club"
+    },
+    {
+      "id": 51,
+      "name": "Q_Diamond"
+    },
+    {
+      "id": 52,
+      "name": "Q_Heart"
+    },
+    {
+      "id": 53,
+      "name": "Q_Spade"
+    },
+    {
+      "id": 54,
+      "name": "Small_Joker"
+    },
+    {
+      "id": 55,
+      "name": "timer"
+    }
+  ],
+  "info": {
+    "year": 2026,
+    "version": "1.0",
+    "contributor": "Label Studio"
+  }
+}

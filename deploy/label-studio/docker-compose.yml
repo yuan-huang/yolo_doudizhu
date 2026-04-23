@@ -1,0 +1,25 @@
+# Label Studio：仅应用容器，使用已有 PostgreSQL（不在本 compose 中启动数据库）
+# 复制 .env.example 为 .env 并填写连接信息后再启动：docker compose up -d
+
+services:
+  labelstudio:
+    image: heartexlabs/label-studio:latest
+    container_name: labelstudio
+    restart: unless-stopped
+    ports:
+      - "${LABEL_STUDIO_PORT:-8080}:8080"
+    environment:
+      DJANGO_DB: default
+      POSTGRE_NAME: ${POSTGRE_NAME}
+      POSTGRE_USER: ${POSTGRE_USER}
+      POSTGRE_PASSWORD: ${POSTGRE_PASSWORD}
+      POSTGRE_HOST: ${POSTGRE_HOST}
+      POSTGRE_PORT: ${POSTGRE_PORT}
+    volumes:
+      - ls_data:/label-studio/data
+    # 若容器内无法解析主机名 york-x99，请改为宿主机可解析的 IP，或取消下面注释并填写静态解析：
+    # extra_hosts:
+    #   - "york-x99:192.168.1.50"
+
+volumes:
+  ls_data:

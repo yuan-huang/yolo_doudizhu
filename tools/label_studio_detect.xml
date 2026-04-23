@@ -1,0 +1,28 @@
+<View>
+  <Image name="image" value="$image"/>
+  <!-- 与 datasets/game/classes.txt、data/game.yaml 的 names 一致；category 为 YOLO class id（SDK 会按字母序分配 id，必须显式写 category） -->
+  <RectangleLabels name="label" toName="image">
+    <Label value="1" background="#e53935" category="0"/>
+    <Label value="10" background="#d81b60" category="1"/>
+    <Label value="2" background="#8e24aa" category="2"/>
+    <Label value="3" background="#5e35b1" category="3"/>
+    <Label value="4" background="#3949ab" category="4"/>
+    <Label value="5" background="#1e88e5" category="5"/>
+    <Label value="6" background="#039be5" category="6"/>
+    <Label value="7" background="#00acc1" category="7"/>
+    <Label value="8" background="#00897b" category="8"/>
+    <Label value="9" background="#43a047" category="9"/>
+    <Label value="A" background="#7cb342" category="10"/>
+    <Label value="J" background="#c0ca33" category="11"/>
+    <Label value="K" background="#fdd835" category="12"/>
+    <Label value="Q" background="#ffb300" category="13"/>
+    <Label value="上家地主" background="#fb8c00" category="14"/>
+    <Label value="下家地主" background="#f4511e" category="15"/>
+    <Label value="不出" background="#6d4c41" category="16"/>
+    <Label value="大王" background="#546e7a" category="17"/>
+    <Label value="小鬼" background="#757575" category="18"/>
+    <Label value="开始游戏" background="#424242" category="19"/>
+    <Label value="我是地主" background="#e91e63" category="20"/>
+    <Label value="退出本局" background="#673ab7" category="21"/>
+  </RectangleLabels>
+</View>

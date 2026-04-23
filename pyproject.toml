@@ -1,0 +1,36 @@
+[project]
+name = "yolo-doudizhu"
+version = "0.1.0"
+description = "YOLO26n 斗地主/小游戏画面检测：本地标注、训练、截屏推理"
+requires-python = "==3.11.*"
+dependencies = [
+    "ultralytics>=8.4.0",
+    "opencv-python>=4.8.0",
+    "numpy>=1.24.0",
+    "mss>=9.0.0",
+    "Pillow>=10.0.0",
+    "labelImg>=1.8.6",
+    # 实际版本由下方 PyTorch CUDA 12.8 索引解析（+cu128）
+    "torch>=2.1.0",
+    "torchvision>=0.16.0",
+    "pyside6>=6.11.0",
+]
+
+[tool.uv]
+package = false
+# labelImg 会拉取较新的 pyqt5-qt5，部分版本无 Windows wheel；强制使用兼容 Win 的版本
+constraint-dependencies = ["pyqt5-qt5==5.15.2"]
+
+# GPU：仅从官方 cu128 索引取 torch / torchvision，其余包仍走 PyPI
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu128" }
+torchvision = { index = "pytorch-cu128" }
+
+# 可选：本机浏览器打标（比 labelImg 稳），安装：uv sync --extra labelstudio
+[project.optional-dependencies]
+labelstudio = ["label-studio>=1.13.0,<2"]
